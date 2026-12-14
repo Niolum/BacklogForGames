@@ -13,7 +13,6 @@ services:
     volumes:
       - backlog_db:/var/lib/postgresql/data
   web:
-    # build: .
     build:
       context: .
       args:
