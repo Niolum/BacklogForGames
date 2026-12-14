@@ -3,7 +3,7 @@
 API for a personal game list. A user keeps games they plan to play, marks games they have finished, rates finished games, and leaves comments on catalog games.
 
 [![Python](https://img.shields.io/badge/python-3.14-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.142.2-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.162.0-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![Coverage](https://img.shields.io/badge/coverage-98%25-brightgreen)](https://coverage.readthedocs.io/)
 
 ## Features
