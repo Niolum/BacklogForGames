@@ -11,7 +11,6 @@ init_deps()
 
 app = FastAPI(
     version='1.0.0',
-    root_path='/api/v1',
     title=settings.project_name,
 )
 register_exception_handlers(app)
